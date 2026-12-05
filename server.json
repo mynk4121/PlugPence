@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mynk4121/plugpence",
+  "title": "PlugPence",
+  "description": "Exact running costs for UK household appliances, using the current Ofgem price cap.",
+  "version": "1.0.0",
+  "websiteUrl": "https://plugpence.netlify.app",
+  "repository": {
+    "url": "https://github.com/mynk4121/PlugPence",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plugpence.netlify.app/mcp"
+    }
+  ]
+}
