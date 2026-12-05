@@ -7,6 +7,8 @@
 
 ### 🔗 Live: [plugpence.netlify.app](https://plugpence.netlify.app) · MCP server: `https://plugpence.netlify.app/mcp`
 
+<!-- mcp-name: io.github.mynk4121/plugpence -->
+
 <p align="center">
   <a href="https://plugpence.netlify.app">
     <img src="docs/demo.gif" alt="PlugPence demo: costing a tumble dryer, using your own electricity price, comparing an air fryer with an oven, a household breakdown, and the Use with AI section" width="900" />
@@ -139,6 +141,15 @@ Try the local MCP server with the MCP Inspector (`npx @modelcontextprotocol/insp
 
 Import this repository in Netlify and click Deploy. `netlify.toml` sets the build, the functions folder and security headers. There are no environment variables to set (optionally, `MCP_ALLOWED_ORIGINS` adds extra browser origins allowed to call `/mcp`).
 
+## Contributing
+
+Contributions are welcome, especially new appliances. See [CONTRIBUTING.md](CONTRIBUTING.md) for a 3-line guide, and the
+[good first issues](https://github.com/mynk4121/PlugPence/labels/good%20first%20issue) to get started.
+
 ## License
 
 [MIT](LICENSE). Price data: Ofgem energy price cap.
+
+---
+
+<p align="center"><strong>If PlugPence saved you money, a ⭐ helps others find it.</strong></p>
